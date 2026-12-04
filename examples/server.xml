@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="host">
+    <string>example.local</string>
+  </constant>
+  <constant name="port">
+    <number>8080</number>
+  </constant>
+  <constant name="timeout">
+    <number>30.5</number>
+  </constant>
+  <constant name="endpoints">
+    <array>
+      <string>/api</string>
+      <string>/static</string>
+      <string>/health</string>
+    </array>
+  </constant>
+  <constant name="server">
+    <array>
+      <string>example.local</string>
+      <number>8080</number>
+      <number>30.5</number>
+      <array>
+        <string>/api</string>
+        <string>/static</string>
+        <string>/health</string>
+      </array>
+    </array>
+  </constant>
+</config>

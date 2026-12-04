@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="flour">
+    <number>250</number>
+  </constant>
+  <constant name="milk">
+    <number>0.5</number>
+  </constant>
+  <constant name="title">
+    <string>Блины</string>
+  </constant>
+  <constant name="temperature">
+    <number>-1.5e1</number>
+  </constant>
+  <constant name="ingredients">
+    <array>
+      <array>
+        <string>мука</string>
+        <number>250</number>
+      </array>
+      <array>
+        <string>молоко</string>
+        <number>0.5</number>
+      </array>
+      <array>
+        <string>соль</string>
+        <number>.5</number>
+      </array>
+    </array>
+  </constant>
+  <string>Блины</string>
+  <array>
+    <array>
+      <string>мука</string>
+      <number>250</number>
+    </array>
+    <array>
+      <string>молоко</string>
+      <number>0.5</number>
+    </array>
+    <array>
+      <string>соль</string>
+      <number>.5</number>
+    </array>
+  </array>
+</config>
