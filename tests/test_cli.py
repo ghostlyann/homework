@@ -50,6 +50,15 @@ class CliTests(unittest.TestCase):
         self.assertIn("Синтаксическая ошибка", err)
         self.assertIsNone(out)
 
+    def test_creates_output_folder(self):
+        """Недостающие папки выходного пути создаются."""
+        source = self.dir / "in.cfg"
+        source.write_text("1", encoding="utf-8")
+        target = self.dir / "new" / "deep" / "out.xml"
+        code = main(["-i", str(source), "-o", str(target)])
+        self.assertEqual(code, EXIT_OK)
+        self.assertTrue(target.exists())
+
     def test_missing_input_file(self):
         """Нет входного файла: код 1 и сообщение."""
         err = io.StringIO()

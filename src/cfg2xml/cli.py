@@ -33,7 +33,9 @@ def run(input_path, output_path):
     """Читает вход, транслирует и записывает результат в файл."""
     text = Path(input_path).read_text(encoding=ENCODING)
     xml_text = convert(text)
-    Path(output_path).write_text(xml_text, encoding=ENCODING)
+    target = Path(output_path)
+    target.parent.mkdir(parents=True, exist_ok=True)
+    target.write_text(xml_text, encoding=ENCODING)
 
 
 def main(argv=None):
