@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<config>
+  <constant name="min_temp">
+    <number>18.5</number>
+  </constant>
+  <constant name="plant">
+    <string>Томаты</string>
+  </constant>
+  <constant name="sensors">
+    <array>
+      <string>t1</string>
+      <string>t2</string>
+    </array>
+  </constant>
+  <constant name="greenhouse">
+    <array>
+      <string>Томаты</string>
+      <number>18.5</number>
+      <array>
+        <string>t1</string>
+        <string>t2</string>
+      </array>
+    </array>
+  </constant>
+</config>
